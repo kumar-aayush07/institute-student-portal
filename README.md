@@ -48,3 +48,6 @@ The footer's Privacy, Accessibility, Help and Contact items are presentation lin
 
 ## Supabase-backed login and assignments
 See `SUPABASE-SETUP.md` for authentication setup, admin-created student accounts, assignment publishing, and private submissions.
+
+## Compensation tab
+The student dashboard includes a Compensation tab based on the 8-page reference PDF `assets/compensation/Transportation-Endorsement-Compensation-Claim-Form.pdf` (Form Ref: IITM/ACAD/CSE/COMP/2026/12). Students can complete Sections A–I, save a draft in the current browser, and print or save a PDF copy. Drafts are stored locally in browser storage and are not sent to Supabase or the Department. The reference PDF does not specify an official submission deadline, email address, online submission link, or enquiry contact; the page therefore does not claim to submit an official claim. Sections J and K are intentionally excluded from the student-facing form because they are marked for departmental and administrative/finance use only.

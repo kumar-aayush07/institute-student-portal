@@ -64,6 +64,7 @@
       <a href="#attendance" data-section="Attendance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18M8 14l2.5 2.5L16 11"/></svg>Attendance</a>
       <a href="#notices" data-section="Notices"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>Notices</a>
       <a href="#assignment" data-section="Assignment"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 4h-3a2 2 0 0 0-2 2v14h18V6a2 2 0 0 0-2-2h-3M8 2h8v4H8zM7 12h10M7 16h7"/></svg>Assignment</a>
+      <a href="#compensation" data-section="Compensation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h4"/><path d="M16 16l2 2 4-4"/></svg>Compensation</a>
       <a href="#exam" data-section="Exam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 3H5a2 2 0 0 0-2 2v16h18V5a2 2 0 0 0-2-2h-3M8 2h8v4H8zM7 11h10M7 15h10M7 19h6"/></svg>Exam</a>
       <a href="#results" data-section="Results &amp; Gradecard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Results &amp; Gradecard</a>
       <a href="#account" data-section="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Account</a>
@@ -347,7 +348,7 @@
         </div>
         <div class="attendance-vacation-banner">
           <span class="attendance-vacation-icon">✦</span>
-          <div><strong>Durga Puja – Chhath Puja vacation</strong><p>17 October – 16 November 2026 · Institute vacation. No online class sessions are counted during this period.</p></div>
+          <div><strong>Durga Puja – Chhath Puja vacation</strong><p>17 October – 15 November 2026 · Institute vacation. No online class sessions are counted during this period.</p></div>
           <span class="attendance-record-tag">Institute break</span>
         </div>
         <div class="attendance-holiday-list"><strong>Calendar note</strong><p>Weekends and listed festival / public-holiday dates are shown in orange. The institute's officially notified academic holiday list should be treated as final; regional and institute-specific closures may differ.</p></div>
@@ -426,13 +427,13 @@
         </div>
         <div class="official-assignment-facts">
           <div><span>Issue date</span><strong>30 October 2026</strong></div>
-          <div><span>Submission deadline</span><strong>16 November 2026 · 11:59 AM IST</strong></div>
+          <div><span>Submission deadline</span><strong>15 November 2026 · 11:59 PM IST</strong></div>
           <div><span>Faculty / Evaluator</span><strong>Shyam Iyer Reddy</strong></div>
           <div><span>Course codes</span><strong>CS2500X · CS260L · CS260P</strong></div>
         </div>
         <div class="assignment-countdown" aria-live="polite">
           <div class="assignment-countdown-copy"><span class="eyebrow">Time remaining until submission closes</span><strong id="officialAssignmentCountdownLabel">Calculating deadline…</strong><small>Countdown uses India Standard Time (IST).</small></div>
-          <div class="assignment-countdown-units" id="officialAssignmentCountdown" data-deadline="2026-11-16T11:59:00+05:30">
+          <div class="assignment-countdown-units" id="officialAssignmentCountdown" data-deadline="2026-11-15T23:59:00+05:30">
             <div><strong id="assignmentDays">—</strong><span>Days</span></div><div><strong id="assignmentHours">—</strong><span>Hours</span></div><div><strong id="assignmentMinutes">—</strong><span>Minutes</span></div><div><strong id="assignmentSeconds">—</strong><span>Seconds</span></div>
           </div>
         </div>
@@ -524,6 +525,99 @@
       <div id="assignmentList" class="assignment-list" aria-live="polite">
         <div class="assignment-empty">Loading published assignments…</div>
       </div>
+    </section>
+
+    <section id="compensationSection" hidden class="compensation-page">
+      <div class="dashboard-welcome compensation-welcome">
+        <div><div class="eyebrow">STUDENT SERVICES · TRANSPORT SUPPORT</div><h1>Compensation &amp; Travel Endorsement</h1><p>Complete the transportation endorsement and additional travel expense claim form using the institute reference document.</p></div>
+        <div class="compensation-reference"><span>FORM REFERENCE</span><strong>IITM/ACAD/CSE/COMP/2026/12</strong><small>Issued 29 December 2026 · Academic Session 2026–27</small></div>
+        <a class="compensation-reference-link" href="assets/compensation/Transportation-Endorsement-Compensation-Claim-Form.pdf" target="_blank" rel="noopener">View original 8-page reference PDF <span>↗</span></a>
+      </div>
+
+      <div class="compensation-alert"><span class="compensation-alert-icon">i</span><div><strong>Before you begin</strong><p>This application is for eligible CSE students and their parents/guardians. It records transportation arrangements and eligible additional expenses arising directly from the revised hostel/institute reporting schedule. Submission does not guarantee endorsement or reimbursement.</p></div></div>
+
+      <div class="compensation-schedule-card">
+        <div><span class="eyebrow">REVISED CSE REPORTING SCHEDULE</span><strong>4–6 January 2027</strong><small>Monday to Wednesday · 10:00 AM–04:00 PM</small></div>
+        <div><span class="eyebrow">REPORTING VENUE</span><strong>Administrative Building, Gajendra Circle</strong><small>Indian Institute of Technology Madras, Chennai</small></div>
+      </div>
+
+      <form id="compensationForm" class="compensation-form" autocomplete="on">
+        <div class="compensation-form-toolbar"><div class="compensation-toolbar-copy"><span class="eyebrow">STUDENT APPLICATION · FORM IITM/ACAD/CSE/COMP/2026/12</span><h2>Transportation Endorsement &amp; Compensation Claim</h2><p>Work through the sections in order. Your progress is tracked and your draft can be saved on this device.</p><div class="compensation-toolbar-meta"><span><i class="comp-status-dot"></i> Student form</span><span>9 applicant sections</span><span>Estimated time: 10–15 minutes</span></div></div><div class="compensation-form-actions"><button type="button" class="compensation-btn secondary" id="compensationSaveDraft">Save draft</button><button type="button" class="compensation-btn primary" id="compensationPrint">Print / Save PDF</button></div></div>
+        <div class="compensation-progress-card" aria-live="polite"><div class="compensation-progress-top"><div><strong>Application progress</strong><span id="compensationProgressText">0% complete · Required fields outstanding</span></div><strong id="compensationProgressPercent">0%</strong></div><div class="compensation-progress-track"><span id="compensationProgressBar" style="width:0%"></span></div><div class="compensation-progress-bottom"><span id="compensationRequiredCount">0 of 0 required fields completed</span><span id="compensationAutoSaveState">Draft not saved</span></div></div>
+        <nav class="compensation-section-nav" aria-label="Application sections"><span class="compensation-section-nav-label">JUMP TO SECTION</span><div><a href="#comp-section-a">A · Student</a><a href="#comp-section-b">B · Guardian</a><a href="#comp-section-c">C · Original travel</a><a href="#comp-section-d">D · Revised travel</a><a href="#comp-section-e">E · Claim</a><a href="#comp-section-f">F · Assistance</a><a href="#comp-section-g">G · Documents</a><a href="#comp-section-h">H · Declaration</a><a href="#comp-section-i">I · Guardian declaration</a></div></nav>
+
+        <div class="compensation-security-note"><strong>Privacy &amp; identity protection</strong><span>Do not enter complete PAN, Aadhaar or other identity numbers. If an identity document is attached to the official claim, mask it and leave at most the last four characters visible. Sections J and K are reserved for official use and are not part of this student form. Saved drafts remain in this browser on this device; do not save personal information on a shared device.</span></div>
+
+        <fieldset class="compensation-fieldset" id="comp-section-a"><legend><span>A</span> Student Identification<small class="comp-section-state">Not started</small></legend><div class="compensation-fields two-col">
+          <label>Student full name <em>*</em><input name="student_name" id="comp_student_name" required autocomplete="name"></label>
+          <label>Revised roll number <em>*</em><input name="revised_roll" id="comp_revised_roll" required placeholder="CS25BXXX"></label>
+          <label>Previous roll number <small>(if applicable)</small><input name="previous_roll"></label>
+          <label>Programme<input value="B.Tech" readonly></label>
+          <label>Department<input value="Computer Science and Engineering" readonly></label>
+          <label>Academic year<input value="2026–27" readonly></label>
+          <label>Registered email address <em>*</em><input name="student_email" id="comp_student_email" type="email" required autocomplete="email"></label>
+          <label>Contact number <em>*</em><input name="student_phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+          <label class="full-width">Student Reporting Pass reference number<input name="reporting_pass_ref"></label>
+        </div></fieldset>
+
+        <fieldset class="compensation-fieldset" id="comp-section-b"><legend><span>B</span> Parent / Guardian Details<small class="comp-section-state">Not started</small></legend><p class="compensation-field-hint">Complete this section when a parent or guardian is involved in the travel claim.</p><div class="compensation-fields two-col">
+          <label>Parent / guardian full name<input name="guardian_name"></label>
+          <label>Relationship to student<input name="guardian_relationship" placeholder="Father / Mother / Guardian"></label>
+          <label>Contact number<input name="guardian_phone" type="tel" inputmode="tel"></label>
+          <label>Email address<input name="guardian_email" type="email"></label>
+          <label class="full-width">Residential address<textarea name="guardian_address" rows="2"></textarea></label>
+          <div class="full-width"><span class="compensation-label">Identity document type</span><div class="compensation-checks"><label><input type="checkbox" name="identity_type" value="PAN Card"> PAN Card</label><label><input type="checkbox" name="identity_type" value="Voter ID"> Voter ID</label><label><input type="checkbox" name="identity_type" value="Aadhaar (masked copy only)"> Aadhaar (masked copy only)</label><label><input type="checkbox" name="identity_type" value="Other"> Other</label></div><label class="compensation-other-specify">If other, specify<input name="identity_type_other" placeholder="Identity document type"></label></div>
+          <label>Last four characters / digits only<input name="identity_last4" maxlength="4" placeholder="Last 4 only"></label>
+          <div><span class="compensation-label">Travelling arrangement <em>*</em></span><div class="compensation-radio-list"><label><input type="radio" name="travelling_arrangement" value="Student travelling alone" required> Student travelling alone</label><label><input type="radio" name="travelling_arrangement" value="Student travelling with parent/guardian"> Student travelling with parent/guardian</label><label><input type="radio" name="travelling_arrangement" value="Student travelling with another authorised accompanying person"> Student travelling with another authorised accompanying person</label></div></div>
+        </div></fieldset>
+
+        <fieldset class="compensation-fieldset" id="comp-section-c"><legend><span>C</span> Original Travel Arrangements<small class="comp-section-state">Not started</small></legend><p class="compensation-field-hint">Record the travel plan as it stood before the reporting schedule was revised.</p><div class="compensation-fields two-col">
+          <label>Departure city<input name="original_departure_city"></label><label>Destination city<input name="original_destination_city"></label>
+          <label>Original journey date<input name="original_journey_date" type="date"></label><label>Original reporting date<input name="original_reporting_date" type="date"></label>
+          <label>Mode of transportation<select name="original_mode"><option value="">Select mode</option><option>Train</option><option>Airplane</option><option>Other</option></select></label><label>Booking date<input name="original_booking_date" type="date"></label>
+          <label>Original ticket / PNR / booking reference<input name="original_booking_ref"></label><label>Number of travellers<input name="original_travellers" type="number" min="1" step="1"></label>
+          <label>Original ticket amount (₹)<input name="original_amount" type="number" min="0" step="0.01"></label><label>Booking status<select name="original_booking_status"><option value="">Select status</option><option>Confirmed</option><option>RAC</option><option>Waiting List</option><option>Cancelled</option><option>Other</option></select></label>
+        </div></fieldset>
+
+        <fieldset class="compensation-fieldset" id="comp-section-d"><legend><span>D</span> Revised Travel Arrangements<small class="comp-section-state">Not started</small></legend><div class="compensation-info-inline">If you do not have a revised ticket yet, leave this section blank for now. You may update it when the booking is available.</div><div class="compensation-fields two-col">
+          <label>Revised departure date<input name="revised_departure_date" type="date"></label><label>Revised arrival date<input name="revised_arrival_date" type="date"></label>
+          <label>Revised reporting date<input name="revised_reporting_date" type="date"></label><label>Mode of transportation<select name="revised_mode"><option value="">Select mode</option><option>Train</option><option>Airplane</option><option>Other</option></select></label>
+          <label>Train number / Flight number<input name="revised_vehicle_number"></label><label>New ticket / booking reference<input name="revised_booking_ref"></label>
+          <label>Travel class<select name="revised_travel_class"><option value="">Select class</option><option>Railway – 2A</option><option>Railway – 3A</option><option>Railway – 3E</option><option>Railway – SL</option><option>Air – Economy</option><option>Air – Premium Economy</option><option>Other</option></select></label><label>Number of travellers<input name="revised_travellers" type="number" min="1" step="1"></label>
+          <label>Revised ticket amount (₹)<input name="revised_amount" type="number" min="0" step="0.01"></label><label>Booking status<select name="revised_booking_status"><option value="">Select status</option><option>Confirmed</option><option>RAC</option><option>Waiting List</option><option>Cancelled</option><option>Other</option></select></label>
+        </div></fieldset>
+
+        <fieldset class="compensation-fieldset" id="comp-section-e"><legend><span>E</span> Compensation / Reimbursement Claim<small class="comp-section-state">Not started</small></legend><p class="compensation-field-hint">Enter the original and revised amounts, then specify the additional expense claimed. Amounts are for verification only.</p><div class="compensation-table-wrap"><table class="compensation-expense-table"><thead><tr><th>Expense description</th><th>Original amount (₹)</th><th>Revised amount (₹)</th><th>Additional expense (₹)</th></tr></thead><tbody>
+          <tr><td>Original travel booking</td><td><input type="number" min="0" step="0.01" name="claim_original_booking"></td><td><input type="number" min="0" step="0.01" name="claim_revised_booking_original_row"></td><td><input type="number" min="0" step="0.01" name="claim_additional_booking"></td></tr>
+          <tr><td>Revised travel booking</td><td><input type="number" min="0" step="0.01" name="claim_original_revised_booking"></td><td><input type="number" min="0" step="0.01" name="claim_revised_booking"></td><td><input type="number" min="0" step="0.01" name="claim_additional_revised_booking"></td></tr>
+          <tr><td>Cancellation charges</td><td><input type="number" min="0" step="0.01" name="claim_original_cancellation"></td><td><input type="number" min="0" step="0.01" name="claim_revised_cancellation"></td><td><input type="number" min="0" step="0.01" name="claim_additional_cancellation"></td></tr>
+          <tr><td>Rescheduling charges</td><td><input type="number" min="0" step="0.01" name="claim_original_rescheduling"></td><td><input type="number" min="0" step="0.01" name="claim_revised_rescheduling"></td><td><input type="number" min="0" step="0.01" name="claim_additional_rescheduling"></td></tr>
+          <tr><td>Other eligible transportation expenses</td><td><input type="number" min="0" step="0.01" name="claim_original_other"></td><td><input type="number" min="0" step="0.01" name="claim_revised_other"></td><td><input type="number" min="0" step="0.01" name="claim_additional_other"></td></tr>
+        </tbody></table></div><div class="compensation-total-line"><span>Total additional amount claimed</span><strong>₹ <input name="total_additional_claimed" id="comp_total_claim" type="number" min="0" step="0.01" placeholder="0.00"></strong></div>
+          <div class="compensation-policy-box"><strong>Eligible travel class limits – subject to formal approval</strong><ul><li>Indian Railways: AC Two Tier (2A) or any lower class.</li><li>Air Travel: Premium Economy or any lower class.</li></ul><p>Claims involving travel classes above these limits require separate authorisation. Only eligible additional expenses directly attributable to the revised reporting arrangements may be considered, subject to verification and approved policy. Automatic reimbursement of the entire journey is not promised.</p></div>
+        </fieldset>
+
+        <fieldset class="compensation-fieldset" id="comp-section-f"><legend><span>F</span> Transportation Facilities / Assistance Required<small class="comp-section-state">Not started</small></legend><p class="compensation-field-hint">No special booking quotas, reserved seats or guaranteed travel arrangements are promised.</p><div class="compensation-checks assistance-checks"><label><input type="checkbox" name="assistance" value="Railway travel assistance"> Railway travel assistance</label><label><input type="checkbox" name="assistance" value="Air travel assistance"> Air travel assistance</label><label><input type="checkbox" name="assistance" value="Travel rescheduling assistance"> Travel rescheduling assistance</label><label><input type="checkbox" name="assistance" value="Assistance for accompanying parent/guardian"> Assistance for accompanying parent/guardian</label><label><input type="checkbox" name="assistance" value="Other"> Other</label></div><label class="compensation-other-specify">If other, specify<input name="assistance_other" placeholder="Specify assistance required"></label><label class="compensation-block-label">Describe the transportation difficulty or assistance required<textarea name="assistance_description" rows="4"></textarea></label></fieldset>
+
+        <fieldset class="compensation-fieldset" id="comp-section-g"><legend><span>G</span> Supporting Document Checklist<small class="comp-section-state">Not started</small></legend><p class="compensation-field-hint">Tick the documents you are including with your claim. Record the number of pages or remarks.</p><div class="compensation-checklist">
+          <label><input type="checkbox" name="documents" value="Student Reporting Pass"><span>Student Reporting Pass</span><input name="pages_reporting_pass" placeholder="Pages / remarks"></label>
+          <label><input type="checkbox" name="documents" value="Student Identity Proof"><span>Student Identity Proof (masked where applicable)</span><input name="pages_student_id" placeholder="Pages / remarks"></label>
+          <label><input type="checkbox" name="documents" value="Original Travel Ticket / Booking Confirmation"><span>Original Travel Ticket / Booking Confirmation</span><input name="pages_original_ticket" placeholder="Pages / remarks"></label>
+          <label><input type="checkbox" name="documents" value="Revised Travel Ticket / Booking Confirmation"><span>Revised Travel Ticket / Booking Confirmation</span><input name="pages_revised_ticket" placeholder="Pages / remarks"></label>
+          <label><input type="checkbox" name="documents" value="Cancellation / Rescheduling Receipt"><span>Cancellation / Rescheduling Receipt</span><input name="pages_cancellation" placeholder="Pages / remarks"></label>
+          <label><input type="checkbox" name="documents" value="Payment Receipt / Transaction Proof"><span>Payment Receipt / Transaction Proof</span><input name="pages_payment" placeholder="Pages / remarks"></label>
+          <label><input type="checkbox" name="documents" value="Parent / Guardian Visiting Pass"><span>Parent / Guardian Visiting Pass, where applicable</span><input name="pages_guardian_pass" placeholder="Pages / remarks"></label>
+          <label><input type="checkbox" name="documents" value="Parent / Guardian Identity Proof"><span>Parent / Guardian Identity Proof, where applicable</span><input name="pages_guardian_id" placeholder="Pages / remarks"></label>
+          <label><input type="checkbox" name="documents" value="Other supporting documents"><span>Other supporting documents</span><input name="pages_other_docs" placeholder="Specify / pages"></label>
+        </div><div class="compensation-security-note compact"><strong>Mask sensitive identity numbers</strong><span>On every copy submitted, mask PAN, Aadhaar, voter ID and other identity numbers, leaving at most the last four characters visible.</span></div></fieldset>
+
+        <fieldset class="compensation-fieldset" id="comp-section-h"><legend><span>H</span> Student Declaration<small class="comp-section-state">Not started</small></legend><div class="compensation-declaration">I hereby declare that the information and documents submitted with this application are true and accurate to the best of my knowledge. I understand that the submitted claim shall be subject to verification, scrutiny and approval by the competent authority. I further understand that submission of this form does not automatically establish eligibility for reimbursement or guarantee payment.</div><label class="compensation-consent"><input type="checkbox" name="student_declaration" required> I have read and agree to the student declaration above. <em>*</em></label><div class="compensation-fields two-col"><label>Student name<input name="declaration_student_name" id="comp_declaration_name"></label><label>Revised roll number<input name="declaration_roll" id="comp_declaration_roll"></label><label>Declaration date<input name="student_declaration_date" type="date"></label></div></fieldset>
+
+        <fieldset class="compensation-fieldset" id="comp-section-i"><legend><span>I</span> Parent / Guardian Declaration<small class="comp-section-state">Not started</small></legend><p class="compensation-field-hint">Complete only where a parent/guardian is involved in the travel claim.</p><div class="compensation-declaration">I confirm that the travel and expense details furnished in this application are accurate to the best of my knowledge. I consent to the verification of the supporting travel documents submitted in connection with this claim.</div><label class="compensation-consent"><input type="checkbox" name="guardian_declaration"> I confirm the parent / guardian declaration above.</label><div class="compensation-fields two-col"><label>Parent / guardian full name<input name="declaration_guardian_name"></label><label>Relationship to student<input name="declaration_guardian_relationship"></label><label>Declaration date<input name="guardian_declaration_date" type="date"></label></div></fieldset>
+
+        <div class="compensation-submission-notice"><strong>Submission arrangements are not yet specified in the reference document.</strong><p>The reference lists no fixed deadline on page 1 (“None. But submit as soon as possible”), while page 8 retains a “[To be communicated]” placeholder. It also leaves the official email address, online submission link and enquiry contact unspecified. This portal page helps you complete and print your application; it does not currently transmit a claim to the Department. Follow the official channel once it is communicated.</p></div>
+        <div class="compensation-form-footer"><div class="compensation-footer-status"><strong id="compensationDraftStatus" role="status">Your entries are not saved until you select Save draft.</strong><small>Drafts are stored locally in this browser and are not submitted to the Institute.</small></div><div class="compensation-form-actions"><button type="button" class="compensation-btn danger" id="compensationClearDraft">Clear saved draft</button><button type="button" class="compensation-btn secondary" id="compensationSaveDraftBottom">Save draft</button><button type="button" class="compensation-btn primary" id="compensationPrintBottom">Print / Save PDF</button></div></div>
+      </form>
     </section>
 
     <section id="accountSection" hidden class="account-page">
@@ -773,6 +867,7 @@
         <a href="dashboard.html#overview">Candidate Dashboard</a>
         <a href="dashboard.html#attendance">Attendance</a>
         <a href="dashboard.html#notices">Notices</a>
+        <a href="dashboard.html#compensation">Compensation</a>
       </div>
       <div class="institution-footer-column">
         <h3>ACADEMICS</h3>
@@ -794,7 +889,7 @@
     <span>© <span class="footer-year"></span> Indian Institute of Technology Madras. All rights reserved.</span>
     <span class="footer-bottom-note">Official Student Portal <i aria-hidden="true"></i> Secure Institutional Access</span>
   </div>
-  <div class="institution-footer-disclaimer"> For Educational and Private use only </div>
+  <div class="institution-footer-disclaimer">For Educational and Private use only</div>
 </footer>
 </div>
 
@@ -838,6 +933,7 @@
   const attendance = document.getElementById('attendanceSection');
   const notices = document.getElementById('noticesSection');
   const assignments = document.getElementById('assignmentSection');
+  const compensation = document.getElementById('compensationSection');
   const exams = document.getElementById('examSection');
   const results = document.getElementById('resultsSection');
   const account = document.getElementById('accountSection');
@@ -857,6 +953,7 @@
     const isAttendance = section === 'Attendance';
     const isNotices = section === 'Notices';
     const isAssignments = section === 'Assignment';
+    const isCompensation = section === 'Compensation';
     const isExam = section === 'Exam';
     const isResults = section === 'Results & Gradecard';
     const isAccount = section === 'Account';
@@ -866,14 +963,15 @@
     attendance.hidden = !isAttendance;
     notices.hidden = !isNotices;
     assignments.hidden = !isAssignments;
+    compensation.hidden = !isCompensation;
     exams.hidden = !isExam;
     results.hidden = !isResults;
     account.hidden = !isAccount;
     documents.hidden = !isDocuments;
     personalInfo.hidden = !isPersonalInfo;
-    message.hidden = isOverview || isAttendance || isNotices || isAssignments || isExam || isResults || isAccount || isDocuments || isPersonalInfo;
+    message.hidden = isOverview || isAttendance || isNotices || isAssignments || isCompensation || isExam || isResults || isAccount || isDocuments || isPersonalInfo;
     breadcrumb.textContent = section;
-    if (!isOverview && !isAttendance && !isNotices && !isAssignments && !isExam && !isResults && !isAccount && !isDocuments && !isPersonalInfo) message.textContent = section + ' section will be added in the next development stage.';
+    if (!isOverview && !isAttendance && !isNotices && !isAssignments && !isCompensation && !isExam && !isResults && !isAccount && !isDocuments && !isPersonalInfo) message.textContent = section + ' section will be added in the next development stage.';
     if (isNotices) loadNotices();
     history.replaceState(null, '', '#' + section.toLowerCase().replaceAll(' ', '-'));
   }
@@ -1063,7 +1161,7 @@ async function loadNotices() {
   });
 
   const initialHash = window.location.hash.slice(1);
-  const initialSection = initialHash === 'attendance' ? 'Attendance' : initialHash === 'notices' ? 'Notices' : initialHash === 'assignment' ? 'Assignment' : initialHash === 'exam' ? 'Exam' : (initialHash === 'results' || initialHash === 'results-&-gradecard') ? 'Results & Gradecard' : 'Overview';
+  const initialSection = initialHash === 'attendance' ? 'Attendance' : initialHash === 'notices' ? 'Notices' : initialHash === 'assignment' ? 'Assignment' : initialHash === 'compensation' ? 'Compensation' : initialHash === 'exam' ? 'Exam' : (initialHash === 'results' || initialHash === 'results-&-gradecard') ? 'Results & Gradecard' : 'Overview';
   showSection(initialSection);
 </script>
 
@@ -1082,6 +1180,108 @@ if (sessionError || !session) {
 } else {
   const user = session.user;
   const metadata = user.user_metadata || {};
+
+  // Compensation claim form: local draft only; no official submission endpoint is specified in the source PDF.
+  const compensationForm = $('compensationForm');
+  if (compensationForm) {
+    const compName = metadata.full_name || metadata.display_name || '';
+    const compRoll = metadata.roll_number || metadata.revised_roll_number || '';
+    $('comp_student_name').value = compName;
+    $('comp_declaration_name').value = compName;
+    $('comp_revised_roll').value = compRoll;
+    $('comp_declaration_roll').value = compRoll;
+    $('comp_student_email').value = user.email || '';
+    const draftKey = `iitm-compensation-draft-${user.id}`;
+    let autoSaveTimer = null;
+    const formToObject = () => {
+      const result = {};
+      [...compensationForm.elements].forEach(el => {
+        if (!el.name || el.type === 'file') return;
+        if (el.type === 'checkbox') { if (!result[el.name]) result[el.name] = []; if (el.checked) result[el.name].push(el.value || true); }
+        else if (el.type === 'radio') { if (el.checked) result[el.name] = el.value; }
+        else result[el.name] = el.value;
+      });
+      return result;
+    };
+    const applyDraft = data => {
+      Object.entries(data || {}).forEach(([name,value]) => {
+        const fields = [...compensationForm.querySelectorAll(`[name="${CSS.escape(name)}"]`)];
+        if (!fields.length) return;
+        if (fields[0].type === 'checkbox') fields.forEach(el => { el.checked = Array.isArray(value) && value.includes(el.value || true); });
+        else if (fields[0].type === 'radio') fields.forEach(el => { el.checked = el.value === value; });
+        else fields[0].value = value ?? '';
+      });
+    };
+    const updateClaimTotal = () => {
+      const values = [...compensationForm.querySelectorAll('[name^="claim_additional_"]')].map(el => Number(el.value || 0));
+      const total = values.reduce((a,b)=>a+b,0);
+      $('comp_total_claim').value = total ? total.toFixed(2) : '';
+    };
+    const updateProgress = () => {
+      const required = [...compensationForm.querySelectorAll('[required]')];
+      const done = required.filter(el => el.type === 'checkbox' || el.type === 'radio' ? (el.type === 'checkbox' ? el.checked : compensationForm.querySelector(`[name="${CSS.escape(el.name)}"]:checked`)) : String(el.value || '').trim()).length;
+      const percent = required.length ? Math.round(done / required.length * 100) : 0;
+      $('compensationProgressBar').style.width = `${percent}%`;
+      $('compensationProgressPercent').textContent = `${percent}%`;
+      $('compensationProgressText').textContent = percent === 100 ? 'All required fields completed' : `${100-percent}% remaining · Complete the required fields`;
+      $('compensationRequiredCount').textContent = `${done} of ${required.length} required fields completed`;
+      compensationForm.querySelectorAll('.compensation-fieldset').forEach(fieldset => {
+        const fields = [...fieldset.querySelectorAll('input,select,textarea')].filter(el => el.type !== 'hidden' && !el.readOnly);
+        const filled = fields.filter(el => el.type === 'checkbox' || el.type === 'radio' ? el.checked : String(el.value || '').trim()).length;
+        const state = fieldset.querySelector('.comp-section-state');
+        if (state) { state.textContent = filled ? `${filled} item${filled===1?'':'s'} entered` : 'Not started'; state.classList.toggle('is-started', filled > 0); }
+      });
+    };
+    const saveCompDraft = (automatic = false) => {
+      try {
+        localStorage.setItem(draftKey, JSON.stringify(formToObject()));
+        const stamp = new Date().toLocaleTimeString('en-IN', {hour:'2-digit',minute:'2-digit'});
+        $('compensationDraftStatus').textContent = automatic ? `Draft automatically saved at ${stamp}.` : `Draft saved on this device at ${new Date().toLocaleString('en-IN')}.`;
+        $('compensationAutoSaveState').textContent = `Saved locally · ${stamp}`;
+        $('compensationAutoSaveState').classList.add('is-saved');
+      } catch (e) {
+        $('compensationDraftStatus').textContent = 'Could not save in this browser. Please print or save a copy.';
+        $('compensationAutoSaveState').textContent = 'Local storage unavailable';
+      }
+    };
+    const scheduleAutoSave = () => {
+      $('compensationAutoSaveState').textContent = 'Unsaved changes';
+      $('compensationAutoSaveState').classList.remove('is-saved');
+      clearTimeout(autoSaveTimer);
+      autoSaveTimer = setTimeout(() => saveCompDraft(true), 700);
+    };
+    try {
+      const saved = localStorage.getItem(draftKey);
+      if (saved) { applyDraft(JSON.parse(saved)); $('compensationDraftStatus').textContent = 'A saved draft was restored from this browser.'; $('compensationAutoSaveState').textContent = 'Saved draft restored'; $('compensationAutoSaveState').classList.add('is-saved'); }
+    } catch (e) { console.warn('Compensation draft could not be restored', e); }
+    const printComp = () => {
+      updateProgress();
+      if (!compensationForm.reportValidity()) return;
+      saveCompDraft(true);
+      $('compensationDraftStatus').textContent = 'Choose “Save as PDF” in your browser print dialog to keep a copy.';
+      window.print();
+    };
+    ['compensationSaveDraft','compensationSaveDraftBottom'].forEach(id => $(id)?.addEventListener('click', () => saveCompDraft(false)));
+    ['compensationPrint','compensationPrintBottom'].forEach(id => $(id)?.addEventListener('click', printComp));
+    $('compensationClearDraft')?.addEventListener('click', () => {
+      if (!confirm('Clear the saved compensation draft from this browser? This cannot be undone.')) return;
+      localStorage.removeItem(draftKey); compensationForm.reset();
+      $('comp_student_name').value = compName; $('comp_declaration_name').value = compName;
+      $('comp_revised_roll').value = compRoll; $('comp_declaration_roll').value = compRoll; $('comp_student_email').value = user.email || '';
+      updateClaimTotal(); updateProgress(); $('compensationDraftStatus').textContent = 'Saved draft cleared. Current form has been reset.'; $('compensationAutoSaveState').textContent = 'Draft cleared';
+    });
+    compensationForm.querySelectorAll('[name^="claim_additional_"]').forEach(el => el.addEventListener('input', updateClaimTotal));
+    compensationForm.querySelector('[name="student_name"]')?.addEventListener('input', e => $('comp_declaration_name').value = e.target.value);
+    compensationForm.querySelector('[name="revised_roll"]')?.addEventListener('input', e => $('comp_declaration_roll').value = e.target.value);
+    compensationForm.addEventListener('input', () => { updateProgress(); scheduleAutoSave(); });
+    compensationForm.addEventListener('change', () => { updateProgress(); scheduleAutoSave(); });
+    compensationForm.querySelectorAll('.compensation-section-nav a').forEach(link => link.addEventListener('click', e => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({behavior:'smooth',block:'start'}); history.replaceState(null,'',`#compensation`); }
+    }));
+    updateClaimTotal(); updateProgress();
+  }
+
 
   // Candidate-editable personal information, stored in Supabase user metadata.
   const personalInfoFields = ["full_name", "date_of_birth", "gender", "nationality", "father_name", "mother_name", "guardian_name", "permanent_address", "permanent_city", "permanent_state", "permanent_pincode", "permanent_country", "correspondence_same", "correspondence_address", "correspondence_city", "correspondence_state", "correspondence_pincode", "correspondence_country", "mobile_primary", "mobile_alternate", "father_mobile", "mother_mobile", "guardian_mobile", "personal_email", "alternate_email", "institutional_email", "emergency_contact_name", "emergency_contact_relation", "emergency_contact_mobile", "blood_group", "medical_notes"];

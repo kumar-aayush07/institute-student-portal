@@ -776,6 +776,16 @@
   font-size: 9px;
   line-height: 1.5;
 }
+.institution-footer-disclaimer {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 0 14px;
+  color: rgba(255, 248, 237, .66);
+  font-size: 9px;
+  line-height: 1.5;
+  letter-spacing: .08em;
+  text-align: center;
+}
 .footer-bottom-note {
   display: inline-flex;
   align-items: center;
@@ -2300,11 +2310,123 @@ body { background: #f2eee8; }
 @media(max-width:850px){.attendance-calendar-layout{grid-template-columns:1fr}.attendance-day-detail{min-height:190px}.attendance-session-list{margin-top:0}}
 @media(max-width:520px){.attendance-calendar-panel{padding:14px!important}.attendance-calendar-toolbar{align-items:flex-start;padding:11px}.attendance-calendar-month-control{gap:8px}.attendance-calendar-month-control strong{font-size:17px}.attendance-calendar-month-control>div{min-width:112px}.attendance-today-button{font-size:9px;padding:7px 8px}.attendance-calendar-weekdays,.attendance-calendar-grid{gap:3px}.attendance-calendar-day{min-height:47px;border-radius:7px}.attendance-calendar-day .attendance-calendar-number{font-size:12px}.attendance-calendar-day small{font-size:7px}.attendance-calendar-blank{min-height:47px}.attendance-calendar-legend{gap:9px 12px;font-size:9px}.attendance-calendar-bottomline{font-size:8px}}
 
-.institution-footer-disclaimer {
-  text-align: center;
-  padding: 12px 16px;
-  color: #d6b98b;
+/* Compensation claim workspace */
+.compensation-page{max-width:1180px;margin:0 auto;padding-bottom:34px;color:#4d3932}
+.compensation-welcome{align-items:flex-start;gap:22px}
+.compensation-reference{display:flex;flex-direction:column;gap:5px;min-width:255px;padding:14px 16px;border:1px solid #e9ddce;border-radius:11px;background:#fffdfa;box-shadow:0 5px 18px #3e211008}
+.compensation-reference span{color:#a17a3d;font-size:8px;font-weight:850;letter-spacing:.16em}
+.compensation-reference strong{color:#6f261f;font-size:11px;letter-spacing:.04em}
+.compensation-reference small{color:#9a877b;font-size:9px}
+.compensation-alert{display:flex;gap:12px;margin:0 0 14px;padding:15px 17px;border:1px solid #ead9c6;border-left:3px solid #b77b37;border-radius:10px;background:#fbf5eb}
+.compensation-alert-icon{display:grid;place-items:center;flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:#f0e3ce;color:#8b5f2e;font-weight:800}
+.compensation-alert strong{display:block;color:#6b4a2d;font-size:11px}.compensation-alert p{margin:4px 0 0;color:#8a7561;font-size:10px;line-height:1.65}
+.compensation-schedule-card{display:grid;grid-template-columns:1fr 1.25fr;gap:12px;margin-bottom:18px}
+.compensation-schedule-card>div{display:flex;flex-direction:column;gap:5px;padding:15px 17px;border:1px solid #eee4d9;border-radius:10px;background:linear-gradient(135deg,#fffdfa,#faf6f0)}
+.compensation-schedule-card .eyebrow{color:#a17a3d;font-size:8px;font-weight:850;letter-spacing:.15em}.compensation-schedule-card strong{color:#512820;font-family:Georgia,serif;font-size:17px;font-weight:600}.compensation-schedule-card small{color:#958176;font-size:9px}
+.compensation-form{display:flex;flex-direction:column;gap:14px}
+.compensation-form-toolbar{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:19px 20px;border:1px solid #e9dfd4;border-radius:12px;background:#fffdfa}
+.compensation-form-toolbar .eyebrow{color:#a17a3d;font-size:8px;font-weight:850;letter-spacing:.16em}.compensation-form-toolbar h2{margin:5px 0;color:#512820;font-family:Georgia,serif;font-size:21px;font-weight:600}.compensation-form-toolbar p{margin:0;color:#948176;font-size:10px;line-height:1.5}
+.compensation-form-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.compensation-btn{min-height:37px;padding:0 13px;border:1px solid transparent;border-radius:8px;font-size:10px;font-weight:800;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}.compensation-btn:hover{transform:translateY(-1px)}.compensation-btn.primary{background:#76271f;color:#fff;box-shadow:0 5px 12px #76271f1c}.compensation-btn.secondary{border-color:#e5d7c7;background:#fff;color:#704536}.compensation-btn.danger{border-color:#f0d8d3;background:#fff8f6;color:#a3443a}
+.compensation-security-note{display:flex;flex-direction:column;gap:4px;padding:12px 15px;border:1px solid #e9d8d0;border-radius:9px;background:#fbf1ee}.compensation-security-note strong{color:#853a31;font-size:10px}.compensation-security-note span{color:#8b7169;font-size:9px;line-height:1.6}.compensation-security-note.compact{margin-top:12px;padding:10px 12px}
+.compensation-fieldset{min-width:0;margin:0;padding:18px 19px 20px;border:1px solid #e9dfd5;border-radius:12px;background:#fffdfa;box-shadow:0 4px 16px #43251a06}
+.compensation-fieldset legend{display:flex;align-items:center;gap:9px;padding:0 9px 0 0;color:#562820;font-size:13px;font-weight:850;letter-spacing:.01em}.compensation-fieldset legend>span{display:grid;place-items:center;width:25px;height:25px;border-radius:7px;background:#76271f;color:#fff;font-size:11px}
+.compensation-field-hint{margin:0 0 13px;color:#98857a;font-size:9px;line-height:1.55}
+.compensation-fields{display:grid;gap:13px 15px}.compensation-fields.two-col{grid-template-columns:repeat(2,minmax(0,1fr))}.compensation-fields label,.compensation-block-label{display:flex;flex-direction:column;gap:6px;color:#6b5147;font-size:9px;font-weight:800}.compensation-fields label em,.compensation-label em,.compensation-consent em{color:#b13e35;font-style:normal}.compensation-fields label small{display:inline;color:#a18d80;font-weight:500}.compensation-fields input,.compensation-fields select,.compensation-fields textarea,.compensation-block-label textarea{width:100%;min-width:0;min-height:37px;padding:9px 10px;border:1px solid #e6dbd0;border-radius:7px;outline:none;background:#fff;color:#4e3a33;font:inherit;font-size:10px;font-weight:500}.compensation-fields textarea,.compensation-block-label textarea{resize:vertical}.compensation-fields input:focus,.compensation-fields select:focus,.compensation-fields textarea:focus,.compensation-block-label textarea:focus{border-color:#bd9251;box-shadow:0 0 0 3px #bd92511a}.compensation-fields input[readonly]{background:#f7f3ee;color:#8b786d}.compensation-fields .full-width{grid-column:1/-1}
+.compensation-label{display:block;margin-bottom:8px;color:#6b5147;font-size:9px;font-weight:800}.compensation-checks,.compensation-radio-list{display:flex;flex-wrap:wrap;gap:10px 18px}.compensation-checks label,.compensation-radio-list label{display:inline-flex;align-items:center;gap:7px;color:#776359;font-size:9px;font-weight:600}.compensation-checks input,.compensation-radio-list input,.compensation-consent input{accent-color:#76271f}.compensation-radio-list{flex-direction:column;align-items:flex-start;gap:8px}
+.compensation-info-inline{margin:0 0 14px;padding:10px 12px;border-left:3px solid #c69b52;background:#fbf6ec;color:#826b4f;font-size:9px;line-height:1.55}
+.compensation-table-wrap{overflow-x:auto;border:1px solid #e8dfd6;border-radius:8px}.compensation-expense-table{width:100%;border-collapse:collapse;min-width:650px}.compensation-expense-table th{padding:10px 11px;background:#282e48;color:#fff;text-align:left;font-size:9px;font-weight:800}.compensation-expense-table td{padding:9px 10px;border-top:1px solid #eee7df;color:#68534a;font-size:9px}.compensation-expense-table td:first-child{min-width:175px;font-weight:700}.compensation-expense-table input{width:100%;min-width:90px;height:32px;padding:6px 8px;border:1px solid #e7ddd3;border-radius:6px;background:#fff;font:inherit;font-size:10px;color:#4d3932}.compensation-total-line{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;padding:13px 14px;border:1px solid #e8dfd6;border-radius:8px;background:#f7f5f2;color:#5c443b;font-size:10px;font-weight:800}.compensation-total-line strong{display:flex;align-items:center;gap:6px;color:#76271f}.compensation-total-line input{width:135px;height:34px;padding:6px 8px;border:1px solid #e4d9ce;border-radius:6px;background:#fff;color:#76271f;font:inherit;font-weight:800}
+.compensation-policy-box{margin-top:13px;padding:13px 15px;border:1px solid #e8cfc7;border-left:3px solid #76271f;border-radius:8px;background:#fbf1ee}.compensation-policy-box strong{color:#80352c;font-size:10px}.compensation-policy-box ul{margin:8px 0;padding-left:18px;color:#6d574e;font-size:9px;line-height:1.7}.compensation-policy-box p{margin:0;color:#806b61;font-size:9px;line-height:1.6}
+.assistance-checks{padding:12px;border:1px solid #eee5dc;border-radius:8px;background:#fff}.compensation-block-label{margin-top:13px}
+.compensation-checklist{display:flex;flex-direction:column;border:1px solid #ece3da;border-radius:8px;overflow:hidden}.compensation-checklist>label{display:grid;grid-template-columns:18px minmax(0,1fr) minmax(130px,220px);align-items:center;gap:10px;padding:9px 11px;border-bottom:1px solid #f0e9e2;color:#665148;font-size:9px}.compensation-checklist>label:last-child{border-bottom:0}.compensation-checklist input[type=checkbox]{accent-color:#76271f}.compensation-checklist input:not([type=checkbox]){width:100%;height:30px;padding:5px 8px;border:1px solid #e8ded4;border-radius:6px;font:inherit;font-size:9px}
+.compensation-declaration{padding:13px 15px;border-left:3px solid #29334f;border-radius:0 7px 7px 0;background:#f3f4f7;color:#5c5d65;font-family:Georgia,serif;font-size:10px;font-style:italic;line-height:1.7}.compensation-consent{display:flex;align-items:center;gap:8px;margin:12px 0;color:#6d554b;font-size:9px;font-weight:750}
+.compensation-submission-notice{padding:15px 17px;border:1px solid #e9d9c3;border-radius:10px;background:#fbf6ec}.compensation-submission-notice strong{color:#76552c;font-size:10px}.compensation-submission-notice p{margin:5px 0 0;color:#8b765c;font-size:9px;line-height:1.65}
+.compensation-form-footer{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 17px;border:1px solid #e8ded4;border-radius:10px;background:#f8f5f0}.compensation-form-footer>span{color:#938176;font-size:9px;line-height:1.5}
+@media(max-width:760px){.compensation-welcome{flex-direction:column}.compensation-reference{width:100%;min-width:0}.compensation-schedule-card{grid-template-columns:1fr}.compensation-form-toolbar,.compensation-form-footer{align-items:flex-start;flex-direction:column}.compensation-form-actions{width:100%}.compensation-btn{flex:1}.compensation-fields.two-col{grid-template-columns:1fr}.compensation-checklist>label{grid-template-columns:18px minmax(0,1fr)}.compensation-checklist>label input:not([type=checkbox]){grid-column:2}}
+@media print{
+  body:has(#compensationSection:not([hidden])){background:#fff!important;color:#111!important}
+  body:has(#compensationSection:not([hidden])) .portal-header,body:has(#compensationSection:not([hidden])) .dashboard-sidebar,body:has(#compensationSection:not([hidden])) .dashboard-topbar,body:has(#compensationSection:not([hidden])) footer,body:has(#compensationSection:not([hidden])) .compensation-form-toolbar .compensation-form-actions,body:has(#compensationSection:not([hidden])) .compensation-form-footer .compensation-form-actions{display:none!important}
+  body:has(#compensationSection:not([hidden])) .dashboard-main{padding:0!important;margin:0!important}
+  body:has(#compensationSection:not([hidden])) #compensationSection{display:block!important;max-width:none!important;padding:0!important}
+  body:has(#compensationSection:not([hidden])) .compensation-fieldset,body:has(#compensationSection:not([hidden])) .compensation-form-toolbar,body:has(#compensationSection:not([hidden])) .compensation-alert,body:has(#compensationSection:not([hidden])) .compensation-schedule-card>div{break-inside:avoid;box-shadow:none!important}
+  body:has(#compensationSection:not([hidden])) .compensation-form{gap:8px}
+  body:has(#compensationSection:not([hidden])) input,body:has(#compensationSection:not([hidden])) select,body:has(#compensationSection:not([hidden])) textarea{color:#111!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body:has(#compensationSection:not([hidden])) .compensation-submission-notice{break-inside:avoid}
+}
+.compensation-reference-link{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px;color:#76271f;font-size:9px;font-weight:800;text-decoration:none}.compensation-reference-link:hover{text-decoration:underline}
+@media print{body:has(#compensationSection:not([hidden])) .compensation-reference-link{display:none!important}}
+
+/* Compensation workspace refinement: hierarchy, guided completion and legible controls */
+.compensation-page{max-width:1240px;padding:8px 0 48px;color:#49352f}
+.compensation-welcome{display:grid;grid-template-columns:minmax(0,1fr) minmax(255px,310px);align-items:center;gap:10px 28px;margin-bottom:22px}
+.compensation-welcome>div:first-child{grid-column:1;grid-row:1}.compensation-welcome h1{font-size:clamp(27px,3vw,36px);line-height:1.12;letter-spacing:-.025em}.compensation-welcome>div:first-child p{max-width:680px;font-size:13px;line-height:1.65}
+.compensation-reference{grid-column:2;grid-row:1;min-width:0;padding:18px 20px;border-radius:14px;box-shadow:0 10px 28px #3920180b}.compensation-reference span{font-size:10px}.compensation-reference strong{font-size:13px}.compensation-reference small{font-size:11px;line-height:1.5}.compensation-reference-link{grid-column:2;grid-row:2;margin:0 0 0 4px;font-size:11px}
+.compensation-alert{align-items:flex-start;margin-bottom:16px;padding:16px 18px;border-radius:12px}.compensation-alert-icon{margin-top:1px}.compensation-alert strong{font-size:13px}.compensation-alert p{font-size:12px;line-height:1.65}
+.compensation-schedule-card{grid-template-columns:.85fr 1.4fr;gap:14px;margin-bottom:20px}.compensation-schedule-card>div{min-height:112px;justify-content:center;padding:18px 20px;border-radius:13px}.compensation-schedule-card .eyebrow{font-size:10px}.compensation-schedule-card strong{font-size:19px;line-height:1.25}.compensation-schedule-card small{font-size:11px;line-height:1.5}
+.compensation-form{gap:16px}.compensation-form-toolbar{align-items:center;padding:22px 24px;border-radius:14px;box-shadow:0 8px 24px #39201808}.compensation-toolbar-copy{min-width:0}.compensation-form-toolbar .eyebrow{font-size:10px}.compensation-form-toolbar h2{font-size:24px;line-height:1.2}.compensation-form-toolbar p{font-size:12px;line-height:1.6}
+.compensation-toolbar-meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;color:#88776e;font-size:10px;font-weight:650}.compensation-toolbar-meta span{display:inline-flex;align-items:center;gap:6px}.comp-status-dot{width:7px;height:7px;border-radius:50%;background:#39845a;box-shadow:0 0 0 3px #39845a19}.compensation-btn{min-height:42px;padding:0 16px;font-size:11px;border-radius:9px}
+.compensation-progress-card{padding:17px 20px;border:1px solid #e9dfd4;border-radius:13px;background:#fffdfa;box-shadow:0 5px 18px #43251a05}.compensation-progress-top,.compensation-progress-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px}.compensation-progress-top>div{display:flex;flex-direction:column;gap:4px}.compensation-progress-top strong{color:#5a3027;font-size:13px}.compensation-progress-top span,.compensation-progress-bottom{color:#948277;font-size:10px}.compensation-progress-top>strong{color:#76271f;font-size:18px;font-variant-numeric:tabular-nums}.compensation-progress-track{height:8px;margin:12px 0 9px;overflow:hidden;border-radius:99px;background:#f0e9e1}.compensation-progress-track span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#76271f,#c89a4b);transition:width .25s ease}.compensation-progress-bottom{font-size:10px}.compensation-progress-bottom #compensationAutoSaveState.is-saved{color:#3f8058;font-weight:750}
+.compensation-section-nav{position:sticky;top:8px;z-index:5;padding:12px 14px;border:1px solid #e8ded3;border-radius:12px;background:#fffdfaf2;box-shadow:0 8px 24px #3420190b;backdrop-filter:blur(10px)}.compensation-section-nav-label{display:block;margin:0 0 9px 2px;color:#9b7a4d;font-size:9px;font-weight:900;letter-spacing:.15em}.compensation-section-nav>div{display:flex;flex-wrap:wrap;gap:7px}.compensation-section-nav a{display:inline-flex;align-items:center;min-height:32px;padding:0 11px;border:1px solid #eee4d9;border-radius:7px;background:#fff;color:#73584c;font-size:10px;font-weight:750;text-decoration:none;transition:background .15s,border-color .15s,color .15s}.compensation-section-nav a:hover{border-color:#cba56c;background:#fbf4e9;color:#76271f}
+.compensation-security-note{padding:14px 17px;border-radius:11px}.compensation-security-note strong{font-size:12px}.compensation-security-note span{font-size:11px;line-height:1.65}.compensation-fieldset{scroll-margin-top:105px;padding:22px 23px 24px;border-radius:14px;box-shadow:0 7px 22px #43251a08}.compensation-fieldset legend{gap:11px;font-size:15px}.compensation-fieldset legend>span{width:30px;height:30px;border-radius:8px;font-size:12px}.comp-section-state{margin-left:auto;padding:5px 8px;border:1px solid #eee6dd;border-radius:99px;color:#9a8b80;font-size:9px;font-weight:650;letter-spacing:0}.comp-section-state.is-started{border-color:#d9e9dc;background:#f0f7f1;color:#477b55}
+.compensation-field-hint{margin:2px 0 17px;font-size:11px;line-height:1.65}.compensation-fields{gap:16px 20px}.compensation-fields label,.compensation-block-label{gap:7px;color:#5f4940;font-size:11px;font-weight:750}.compensation-fields label small{font-size:10px}.compensation-fields input,.compensation-fields select,.compensation-fields textarea,.compensation-block-label textarea{min-height:43px;padding:10px 12px;border-radius:8px;font-size:12px}.compensation-fields textarea,.compensation-block-label textarea{min-height:76px}.compensation-label{margin-bottom:10px;font-size:11px}.compensation-checks,.compensation-radio-list{gap:12px 20px}.compensation-checks label,.compensation-radio-list label{font-size:11px;line-height:1.45}.compensation-checks input,.compensation-radio-list input,.compensation-consent input{width:15px;height:15px;flex:0 0 auto}.compensation-radio-list{gap:10px}.compensation-info-inline{margin-bottom:16px;padding:12px 15px;font-size:11px;line-height:1.6;border-radius:0 8px 8px 0}
+.compensation-table-wrap{border-radius:10px}.compensation-expense-table{min-width:720px}.compensation-expense-table th{padding:13px 14px;font-size:11px}.compensation-expense-table td{padding:11px 12px;font-size:11px}.compensation-expense-table td:first-child{min-width:205px}.compensation-expense-table input{height:38px;min-width:105px;padding:7px 9px;font-size:11px;border-radius:7px}.compensation-total-line{margin-top:14px;padding:15px 17px;font-size:12px;border-radius:10px}.compensation-total-line input{height:39px;font-size:12px}.compensation-policy-box{padding:16px 18px;border-radius:10px}.compensation-policy-box strong{font-size:12px}.compensation-policy-box ul,.compensation-policy-box p{font-size:11px;line-height:1.7}
+.assistance-checks{padding:15px;border-radius:10px}.compensation-block-label{margin-top:16px}.compensation-checklist{border-radius:10px}.compensation-checklist>label{grid-template-columns:20px minmax(0,1fr) minmax(160px,240px);gap:12px;padding:12px 14px;font-size:11px}.compensation-checklist input:not([type=checkbox]){height:35px;padding:7px 9px;font-size:10px;border-radius:7px}.compensation-declaration{padding:16px 18px;font-size:12px;line-height:1.75;border-radius:0 9px 9px 0}.compensation-consent{align-items:flex-start;margin:15px 0;font-size:11px;line-height:1.5}.compensation-consent input{margin-top:1px}
+.compensation-submission-notice{padding:17px 19px;border-radius:12px}.compensation-submission-notice strong{font-size:12px}.compensation-submission-notice p{font-size:11px;line-height:1.7}.compensation-form-footer{padding:17px 19px;border-radius:12px}.compensation-footer-status{display:flex;flex-direction:column;gap:5px}.compensation-footer-status strong{color:#6e554a;font-size:11px;font-weight:750}.compensation-footer-status small{color:#9b8a7e;font-size:10px;line-height:1.5}
+.compensation-other-specify{display:flex;flex-direction:column;gap:6px;margin-top:12px;color:#6b5147;font-size:10px;font-weight:750}.compensation-other-specify input{max-width:460px;min-height:38px;padding:8px 10px;border:1px solid #e6dbd0;border-radius:7px;background:#fff;font:inherit;font-size:11px}.compensation-page :focus-visible{outline:3px solid #c99d551f;outline-offset:2px}
+@media(max-width:900px){.compensation-welcome{grid-template-columns:1fr}.compensation-welcome>div:first-child,.compensation-reference,.compensation-reference-link{grid-column:1;grid-row:auto}.compensation-reference{width:100%}.compensation-reference-link{margin:0}.compensation-section-nav{position:static}}
+@media(max-width:760px){.compensation-form-toolbar{padding:18px}.compensation-form-toolbar h2{font-size:21px}.compensation-schedule-card{grid-template-columns:1fr}.compensation-fieldset{padding:18px 15px 20px}.compensation-fields.two-col{grid-template-columns:1fr}.compensation-progress-card{padding:14px}.compensation-progress-bottom{align-items:flex-start;flex-direction:column;gap:5px}.compensation-section-nav>div{gap:6px}.compensation-section-nav a{font-size:9px;min-height:30px;padding:0 9px}.compensation-checklist>label{grid-template-columns:18px minmax(0,1fr)}.compensation-checklist>label input:not([type=checkbox]){grid-column:2}.compensation-form-footer{align-items:stretch}.compensation-form-actions{width:100%}.compensation-btn{flex:1}}
+@media print{body:has(#compensationSection:not([hidden])) .compensation-progress-card,body:has(#compensationSection:not([hidden])) .compensation-section-nav{display:none!important}body:has(#compensationSection:not([hidden])) .compensation-fieldset{padding:12px 14px!important;border-color:#bbb!important;border-radius:0!important;box-shadow:none!important}body:has(#compensationSection:not([hidden])) .compensation-fieldset legend{font-size:12px!important}body:has(#compensationSection:not([hidden])) .compensation-fields{gap:8px 12px}body:has(#compensationSection:not([hidden])) .compensation-fields input,body:has(#compensationSection:not([hidden])) .compensation-fields select,body:has(#compensationSection:not([hidden])) .compensation-fields textarea{min-height:27px!important;padding:4px 6px!important;border:1px solid #aaa!important;font-size:9px!important}body:has(#compensationSection:not([hidden])) .compensation-toolbar-meta{display:none!important}}
+
+/* Compensation form: keep checkbox/radio choices inline with their labels */
+.compensation-page .compensation-checks,
+.compensation-page .compensation-radio-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+}
+.compensation-page .compensation-checks label,
+.compensation-page .compensation-radio-list label {
+  display: inline-flex;
+  flex: 0 1 auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  min-height: 40px;
+  margin: 0;
+  padding: 9px 12px;
+  border: 1px solid #e9dfd5;
+  border-radius: 8px;
+  background: #fff;
+  color: #665148;
   font-size: 11px;
-  letter-spacing: 0.06em;
-  border-top: 1px solid rgba(214, 166, 79, 0.2);
+  font-weight: 650;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.compensation-page .compensation-checks label:hover,
+.compensation-page .compensation-radio-list label:hover {
+  border-color: #c9a46b;
+  background: #fbf6ee;
+}
+.compensation-page .compensation-checks input,
+.compensation-page .compensation-radio-list input {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  margin: 0;
+  accent-color: #76271f;
+}
+@media (max-width: 600px) {
+  .compensation-page .compensation-checks,
+  .compensation-page .compensation-radio-list {
+    align-items: stretch;
+  }
+  .compensation-page .compensation-checks label,
+  .compensation-page .compensation-radio-list label {
+    flex: 1 1 100%;
+  }
 }
