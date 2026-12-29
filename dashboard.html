@@ -571,21 +571,15 @@
           <div><span class="compensation-label">Travelling arrangement <em>*</em></span><div class="compensation-radio-list"><label><input type="radio" name="travelling_arrangement" value="Student travelling alone" required> Student travelling alone</label><label><input type="radio" name="travelling_arrangement" value="Student travelling with parent/guardian"> Student travelling with parent/guardian</label><label><input type="radio" name="travelling_arrangement" value="Student travelling with another authorised accompanying person"> Student travelling with another authorised accompanying person</label></div></div>
         </div></fieldset>
 
-        <fieldset class="compensation-fieldset" id="comp-section-c"><legend><span>C</span> Original Travel Arrangements<small class="comp-section-state">Not started</small></legend><p class="compensation-field-hint">Record the travel plan as it stood before the reporting schedule was revised.</p><div class="compensation-fields two-col">
+        <fieldset class="compensation-fieldset" id="comp-section-c"><legend><span>C</span> Original Travel Arrangements<small class="comp-section-state">Not started</small></legend><p class="compensation-field-hint">Record the travel plan as it stood before the reporting schedule was revised. Add a separate ticket entry for every train, flight or other booking in the journey.</p><div class="compensation-fields two-col compensation-route-fields">
           <label>Departure city<input name="original_departure_city"></label><label>Destination city<input name="original_destination_city"></label>
           <label>Original journey date<input name="original_journey_date" type="date"></label><label>Original reporting date<input name="original_reporting_date" type="date"></label>
-          <label>Mode of transportation<select name="original_mode"><option value="">Select mode</option><option>Train</option><option>Airplane</option><option>Other</option></select></label><label>Booking date<input name="original_booking_date" type="date"></label>
-          <label>Original ticket / PNR / booking reference<input name="original_booking_ref"></label><label>Number of travellers<input name="original_travellers" type="number" min="1" step="1"></label>
-          <label>Original ticket amount (₹)<input name="original_amount" type="number" min="0" step="0.01"></label><label>Booking status<select name="original_booking_status"><option value="">Select status</option><option>Confirmed</option><option>RAC</option><option>Waiting List</option><option>Cancelled</option><option>Other</option></select></label>
-        </div></fieldset>
+        </div><div class="compensation-ticket-heading"><div><h3>Original tickets / bookings</h3><p>Add each leg of the original journey separately.</p></div><button type="button" class="compensation-btn secondary compensation-add-ticket" data-add-ticket="original">＋ Add another ticket</button></div><div class="compensation-ticket-list" id="originalTicketList" data-ticket-list="original"></div><div class="compensation-ticket-summary" id="originalTicketSummary">0 tickets added</div></fieldset>
 
-        <fieldset class="compensation-fieldset" id="comp-section-d"><legend><span>D</span> Revised Travel Arrangements<small class="comp-section-state">Not started</small></legend><div class="compensation-info-inline">If you do not have a revised ticket yet, leave this section blank for now. You may update it when the booking is available.</div><div class="compensation-fields two-col">
+        <fieldset class="compensation-fieldset" id="comp-section-d"><legend><span>D</span> Revised Travel Arrangements<small class="comp-section-state">Not started</small></legend><div class="compensation-info-inline">If you do not have a revised ticket yet, leave this section blank for now. Add each revised booking separately when available; a multi-leg journey can contain several tickets.</div><div class="compensation-fields two-col compensation-route-fields">
           <label>Revised departure date<input name="revised_departure_date" type="date"></label><label>Revised arrival date<input name="revised_arrival_date" type="date"></label>
-          <label>Revised reporting date<input name="revised_reporting_date" type="date"></label><label>Mode of transportation<select name="revised_mode"><option value="">Select mode</option><option>Train</option><option>Airplane</option><option>Other</option></select></label>
-          <label>Train number / Flight number<input name="revised_vehicle_number"></label><label>New ticket / booking reference<input name="revised_booking_ref"></label>
-          <label>Travel class<select name="revised_travel_class"><option value="">Select class</option><option>Railway – 2A</option><option>Railway – 3A</option><option>Railway – 3E</option><option>Railway – SL</option><option>Air – Economy</option><option>Air – Premium Economy</option><option>Other</option></select></label><label>Number of travellers<input name="revised_travellers" type="number" min="1" step="1"></label>
-          <label>Revised ticket amount (₹)<input name="revised_amount" type="number" min="0" step="0.01"></label><label>Booking status<select name="revised_booking_status"><option value="">Select status</option><option>Confirmed</option><option>RAC</option><option>Waiting List</option><option>Cancelled</option><option>Other</option></select></label>
-        </div></fieldset>
+          <label>Revised reporting date<input name="revised_reporting_date" type="date"></label>
+        </div><div class="compensation-ticket-heading"><div><h3>Revised tickets / bookings</h3><p>Add each train, flight or connecting journey booking separately.</p></div><button type="button" class="compensation-btn secondary compensation-add-ticket" data-add-ticket="revised">＋ Add another ticket</button></div><div class="compensation-ticket-list" id="revisedTicketList" data-ticket-list="revised"></div><div class="compensation-ticket-summary" id="revisedTicketSummary">0 tickets added</div></fieldset>
 
         <fieldset class="compensation-fieldset" id="comp-section-e"><legend><span>E</span> Compensation / Reimbursement Claim<small class="comp-section-state">Not started</small></legend><p class="compensation-field-hint">Enter the original and revised amounts, then specify the additional expense claimed. Amounts are for verification only.</p><div class="compensation-table-wrap"><table class="compensation-expense-table"><thead><tr><th>Expense description</th><th>Original amount (₹)</th><th>Revised amount (₹)</th><th>Additional expense (₹)</th></tr></thead><tbody>
           <tr><td>Original travel booking</td><td><input type="number" min="0" step="0.01" name="claim_original_booking"></td><td><input type="number" min="0" step="0.01" name="claim_revised_booking_original_row"></td><td><input type="number" min="0" step="0.01" name="claim_additional_booking"></td></tr>
@@ -1193,6 +1187,55 @@ if (sessionError || !session) {
     $('comp_student_email').value = user.email || '';
     const draftKey = `iitm-compensation-draft-${user.id}`;
     let autoSaveTimer = null;
+    const ticketLists = { original: $('originalTicketList'), revised: $('revisedTicketList') };
+    const ticketCounts = { original: 0, revised: 0 };
+    const ticketLabel = (kind) => kind === 'original' ? 'Original ticket' : 'Revised ticket';
+    const addTicketCard = (kind, values = {}) => {
+      const list = ticketLists[kind];
+      const index = ticketCounts[kind]++;
+      const prefix = `${kind}_ticket_${index}_`;
+      const card = document.createElement('article');
+      card.className = 'compensation-ticket-card';
+      card.dataset.ticketIndex = String(index);
+      const field = (label, key, type='text', extra='') => `<label>${label}<input name="${prefix}${key}" type="${type}" ${extra} value="${String(values[key] ?? '').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}"></label>`;
+      const select = (label, key, options) => `<label>${label}<select name="${prefix}${key}"><option value="">Select ${label.toLowerCase()}</option>${options.map(v=>`<option ${values[key]===v?'selected':''}>${v}</option>`).join('')}</select></label>`;
+      card.innerHTML = `<div class="compensation-ticket-card-top"><div><span class="compensation-ticket-number">${ticketLabel(kind)} ${index+1}</span><small>Enter details for this individual booking.</small></div><button type="button" class="compensation-ticket-remove" aria-label="Remove ${ticketLabel(kind).toLowerCase()} ${index+1}" ${ticketCounts[kind]===1?'disabled':''}>Remove</button></div><div class="compensation-fields two-col">${field('Mode of transportation','mode','text','list="compTransportModes"')} ${field('Booking date','booking_date','date')} ${field('Ticket / PNR / booking reference','booking_ref')} ${field('Number of travellers','travellers','number','min="1" step="1"')} ${field('Ticket amount (₹)','amount','number','min="0" step="0.01"')} ${select('Booking status','booking_status',['Confirmed','RAC','Waiting List','Cancelled','Other'])}${kind==='revised' ? `${field('Train number / Flight number','vehicle_number')}${select('Travel class','travel_class',['Railway – 2A','Railway – 3A','Railway – 3E','Railway – SL','Air – Economy','Air – Premium Economy','Other'])}` : ''}</div>`;
+      card.querySelector('.compensation-ticket-remove').addEventListener('click', () => { card.remove(); renumberTickets(kind); updateTicketSummary(kind); updateProgress(); scheduleAutoSave(); });
+      list.appendChild(card);
+      updateTicketSummary(kind);
+      return card;
+    };
+    const renumberTickets = kind => {
+      [...ticketLists[kind].children].forEach((card,i) => {
+        const title = card.querySelector('.compensation-ticket-number');
+        if (title) title.textContent = `${ticketLabel(kind)} ${i+1}`;
+        const remove = card.querySelector('.compensation-ticket-remove');
+        if (remove) { remove.disabled = ticketLists[kind].children.length === 1; remove.setAttribute('aria-label',`Remove ${ticketLabel(kind).toLowerCase()} ${i+1}`); }
+      });
+    };
+    const updateTicketSummary = kind => {
+      const cards = [...ticketLists[kind].children];
+      const total = cards.reduce((sum,card)=>sum+Number(card.querySelector(`[name$="_amount"]`)?.value || 0),0);
+      const summary = $(kind === 'original' ? 'originalTicketSummary' : 'revisedTicketSummary');
+      if (summary) summary.textContent = `${cards.length} ticket${cards.length===1?'':'s'} added · Combined ticket amount: ₹${total.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2})}`;
+      renumberTickets(kind);
+    };
+    const restoreTicketCards = data => {
+      for (const kind of ['original','revised']) { ticketLists[kind].innerHTML=''; ticketCounts[kind]=0; }
+        const indices = Object.keys(data || {}).map(name => { const m=name.match(new RegExp(`^${kind}_ticket_(\\d+)_`)); return m ? Number(m[1]) : -1; }).filter(i=>i>=0);
+        const count = Math.max(1, indices.length ? Math.max(...indices)+1 : 1);
+        for (let i=0;i<count;i++) {
+          const values={};
+          Object.entries(data || {}).forEach(([name,value])=>{ const match=name.match(new RegExp(`^${kind}_ticket_${i}_(.+)$`)); if(match) values[match[1]]=value; });
+          addTicketCard(kind,values);
+        }
+      }
+    };
+    document.querySelectorAll('[data-add-ticket]').forEach(button => button.addEventListener('click', () => {
+      const kind=button.dataset.addTicket; addTicketCard(kind); updateProgress(); scheduleAutoSave();
+    }));
+    const transportDatalist=document.createElement('datalist'); transportDatalist.id='compTransportModes'; transportDatalist.innerHTML='<option value="Train"><option value="Airplane"><option value="Bus"><option value="Other">'; document.body.appendChild(transportDatalist);
+    addTicketCard('original'); addTicketCard('revised');
     const formToObject = () => {
       const result = {};
       [...compensationForm.elements].forEach(el => {
@@ -1252,7 +1295,7 @@ if (sessionError || !session) {
     };
     try {
       const saved = localStorage.getItem(draftKey);
-      if (saved) { applyDraft(JSON.parse(saved)); $('compensationDraftStatus').textContent = 'A saved draft was restored from this browser.'; $('compensationAutoSaveState').textContent = 'Saved draft restored'; $('compensationAutoSaveState').classList.add('is-saved'); }
+      if (saved) { const savedData=JSON.parse(saved); restoreTicketCards(savedData); applyDraft(savedData); $('compensationDraftStatus').textContent = 'A saved draft was restored from this browser.'; $('compensationAutoSaveState').textContent = 'Saved draft restored'; $('compensationAutoSaveState').classList.add('is-saved'); }
     } catch (e) { console.warn('Compensation draft could not be restored', e); }
     const printComp = () => {
       updateProgress();
@@ -1266,6 +1309,7 @@ if (sessionError || !session) {
     $('compensationClearDraft')?.addEventListener('click', () => {
       if (!confirm('Clear the saved compensation draft from this browser? This cannot be undone.')) return;
       localStorage.removeItem(draftKey); compensationForm.reset();
+      ticketLists.original.innerHTML=''; ticketLists.revised.innerHTML=''; ticketCounts.original=0; ticketCounts.revised=0; addTicketCard('original'); addTicketCard('revised');
       $('comp_student_name').value = compName; $('comp_declaration_name').value = compName;
       $('comp_revised_roll').value = compRoll; $('comp_declaration_roll').value = compRoll; $('comp_student_email').value = user.email || '';
       updateClaimTotal(); updateProgress(); $('compensationDraftStatus').textContent = 'Saved draft cleared. Current form has been reset.'; $('compensationAutoSaveState').textContent = 'Draft cleared';
@@ -1273,7 +1317,7 @@ if (sessionError || !session) {
     compensationForm.querySelectorAll('[name^="claim_additional_"]').forEach(el => el.addEventListener('input', updateClaimTotal));
     compensationForm.querySelector('[name="student_name"]')?.addEventListener('input', e => $('comp_declaration_name').value = e.target.value);
     compensationForm.querySelector('[name="revised_roll"]')?.addEventListener('input', e => $('comp_declaration_roll').value = e.target.value);
-    compensationForm.addEventListener('input', () => { updateProgress(); scheduleAutoSave(); });
+    compensationForm.addEventListener('input', e => { if (e.target.name?.includes('_ticket_')) { const kind=e.target.name.startsWith('original_')?'original':'revised'; updateTicketSummary(kind); } updateProgress(); scheduleAutoSave(); });
     compensationForm.addEventListener('change', () => { updateProgress(); scheduleAutoSave(); });
     compensationForm.querySelectorAll('.compensation-section-nav a').forEach(link => link.addEventListener('click', e => {
       const target = document.querySelector(link.getAttribute('href'));

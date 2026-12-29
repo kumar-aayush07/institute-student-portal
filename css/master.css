@@ -2430,3 +2430,20 @@ body { background: #f2eee8; }
     flex: 1 1 100%;
   }
 }
+
+/* Multi-ticket travel entries in the Compensation application */
+.compensation-ticket-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:22px 0 12px;padding-top:17px;border-top:1px solid #eee5dc}
+.compensation-ticket-heading h3{margin:0;color:#57291f;font-size:14px;font-weight:850}
+.compensation-ticket-heading p{margin:4px 0 0;color:#927f73;font-size:11px;line-height:1.5}
+.compensation-ticket-card{margin:0 0 12px;padding:16px;border:1px solid #e8ded3;border-radius:11px;background:linear-gradient(145deg,#fff 0%,#fdfaf6 100%)}
+.compensation-ticket-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.compensation-ticket-card-top>div{display:flex;flex-direction:column;gap:4px}
+.compensation-ticket-number{color:#76271f;font-size:12px;font-weight:850;letter-spacing:.02em}
+.compensation-ticket-card-top small{color:#97877d;font-size:10px}
+.compensation-ticket-remove{border:1px solid #ead8d3;border-radius:7px;background:#fff8f6;color:#9d443b;padding:7px 10px;font:inherit;font-size:10px;font-weight:750;cursor:pointer}
+.compensation-ticket-remove:hover:not(:disabled){background:#f8e8e4;border-color:#d9b5ad}
+.compensation-ticket-remove:disabled{opacity:.35;cursor:not-allowed}
+.compensation-add-ticket{white-space:nowrap}
+.compensation-ticket-summary{display:flex;justify-content:flex-end;margin:7px 2px 0;color:#78675d;font-size:11px;font-weight:750}
+@media(max-width:760px){.compensation-ticket-heading{align-items:flex-start;flex-direction:column}.compensation-ticket-heading .compensation-btn{width:100%}.compensation-ticket-card{padding:13px}.compensation-ticket-summary{justify-content:flex-start}}
+@media print{.compensation-ticket-heading .compensation-add-ticket,.compensation-ticket-remove{display:none!important}.compensation-ticket-card{break-inside:avoid;border:1px solid #aaa!important;background:#fff!important}}
